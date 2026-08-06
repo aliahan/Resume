@@ -1,0 +1,177 @@
+% \documentclass[letterpaper]{moderncv}
+\documentclass[11pt,a4paper,sans]{moderncv} 
+\usepackage{lmodern}
+% \moderncvstyle{banking} 
+% \usepackage{textcomp}
+\usepackage[utf8]{inputenc}  
+\usepackage{fdsymbol}
+\usepackage{xcolor}
+\definecolor{same_blue}{rgb}{0.22,0.45,0.70}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+\usepackage[utf8]{inputenc}
+\usepackage[scale=0.85]{geometry}
+\name{Ali Ahangarpour}{}
+% \address{Toronto, ON}
+% \phone[mobile]{(672) 293-8485}
+\email{ahangarpourali@gmail.com}
+\social[linkedin][www.linkedin.com/in/ali-ahangarpour-3101271b7]{Ali Ahangarpour}
+\social[scholar][]{\href{https://scholar.google.com/citations?user=WbiNWFgAAAAJ&hl=en}{Google Scholar}}
+\social[github][github.com/aliahan]{aliahan}
+
+\begin{document}
+
+\begin{center}
+{\fontsize{28}{0}\selectfont \scshape Ali Ahangarpour}
+\\ \vspace{2mm}
+\href{mailto:ahangarpourali@gmail.com}{\faEnvelope\enspace ahangarpourali@gmail.com}\hfill
+\href{https://www.linkedin.com/in/ali-ahangarpour-3101271b7/}{Ali Ahangarpour}\hfill
+\href{https://github.com/aliahan}{\faGithub\enspace aliahan}\hfill
+\href{https://scholar.google.com/citations?user=WbiNWFgAAAAJ&hl=en}{\faGraduationCap\enspace Google Scholar}
+\end{center}
+
+\vspace{-5mm}
+\section{Professional Summary}
+
+Data professional with experience analyzing operational and incident data, investigating data quality issues, and developing SQL, Python, and Power BI solutions for enterprise reporting. Skilled in data profiling, lineage tracing, ETL/ELT pipeline development, root-cause analysis, KPI reporting, and translating business requirements into reliable data products. Experienced working with ServiceNow, Azure Data Factory, Microsoft Azure, relational databases, and cross-functional business and technical teams.
+\section{Skills}
+
+\textbf{Data Analysis \& Engineering:} Power BI, Excel, ETL/ELT, Data Modeling, PySpark, Microsoft Fabric \\
+\textbf{Programming Languages:} SQL, Python (NumPy, Pandas, Matplotlib, SciPy), C/C++ (OOP) \\
+\textbf{Cloud \& Platforms:} Azure, AWS, GCP, Docker, Linux \\
+\textbf{Machine Learning \& AI:} Scikit-learn, TensorFlow, PyTorch, Hugging Face \\
+\textbf{Tools:} ServiceNow, Jira, Azure Data Factory, SSMS, SSIS, Git, Jupyter Notebook, Visual Studio Code \\
+
+\vspace{-3mm}
+
+\section{Work Experience}
+
+\textbf{Data Engineer, Government of BC} \hfill \textit{Jan 2026 -- Ongoing}
+\begin{itemize}
+    \vspace{2mm}
+       \item Analyzed operational performance, incident trends, and service anomalies across multiple datasets, presenting findings through Power BI dashboards and KPI reports to stakeholders at all levels.
+    \item Provisioned and maintained an Azure SQL Managed Instance hosting 5 databases supporting financial reporting, order management, and incident management operations.
+    \item Led the migration of on-premises data infrastructure and pipelines to Microsoft Azure using Azure Data Factory, reducing maintenance and operational costs while establishing a centralized, cloud-native data platform for enterprise reporting.
+    \item Designed and deployed scalable ETL/ELT pipelines using Azure Data Factory and Microsoft Fabric to ingest data from SQL Server, ServiceNow, and CSV sources into a centralized data warehouse, enabling automated Power BI reporting and eliminating manual data processes.
+    \item Traced end-to-end data lineage across ServiceNow, SQL Server, transformation pipelines, and Power BI during migration, reconciling discrepancies and triaging data quality incidents to ensure reporting accuracy and completeness.
+    \item Partnered with business stakeholders and analysts to translate reporting requirements into SQL-based data solutions, delivering views, stored procedures, and automated pipelines that powered operational Power BI dashboards.
+    \item Administered Microsoft SQL Server databases across on-premises and Azure environments, including query optimization, access management, and workflow monitoring to ensure reporting continuity throughout cloud migration.
+    \item Documented ETL pipeline logic, data validation procedures, and reporting workflows to support data governance, audit readiness, and operational continuity.
+\end{itemize}
+\vspace{2mm}
+
+\textbf{Data Engineer Co-op, Government of BC} \hfill \textit{Jan 2025 -- Dec 2025}
+\begin{itemize}
+    \vspace{2mm}
+    \item Developed Power BI dashboards and recurring reports tracking incident volumes, request status, resolution trends, and operational KPIs for service-management stakeholders.
+    \item Designed and developed SQL Server tables, views, and stored procedures to clean, join, transform, and aggregate ServiceNow incident, request, task, and feedback data for reporting and analysis.
+
+    \item Built a Python-based analytics pipeline applying topic modeling, correlation analysis, and graph-based clustering on ServiceNow incident and request data to surface patterns and relationships across incidents, requests, and feedback for operational reporting.
+    % \item Leveraged PySpark within Microsoft Fabric to preprocess unstructured ServiceNow incident descriptions and feedback data, perform large-scale aggregations and joins across multiple datasets, and deliver structured outputs for topic modeling and Power BI reporting.
+   
+    \item Collaborated with the incident-management team to clarify data definitions, validate analytical results, and improve the reliability of operational reporting.
+\end{itemize}
+
+\section{Education}
+
+\textbf{M.Sc. Computer Science} \hfill \textit{Sept 2023 -- Dec 2025} \\
+University of Victoria, Victoria, BC, Canada \\
+Thesis: Identifying and Analyzing Serving Satellites in Two Major LEO Constellations \href{https://dspace.library.uvic.ca/items/ffff4793-3db5-4cd4-af2b-82089f35ef4e}{(Available Online)}
+\begin{itemize}
+    \item Developed an end-to-end data processing and analysis pipeline to identify serving satellites from raw user terminal telemetry across Starlink and OneWeb constellations.
+    \item Designed scalable workflows for data collection, cleaning, transformation, and validation on large-scale satellite telemetry datasets to support network performance analysis.
+    \item Analyzed satellite operational data to investigate network performance, handover behavior, and satellite selection strategies across LEO constellations, resulting in multiple peer-reviewed publications.
+\end{itemize}
+Supervisor: \href{http://webhome.cs.uvic.ca/~pan/}{Prof. J. Pan}
+
+\vspace{2mm}
+
+\textbf{B.Sc. Computer Engineering} \hfill \textit{Sept 2019 -- Jul 2023} \\
+Isfahan University of Technology, Isfahan, Iran \\
+Thesis: Robustness Evaluation of RL-based Algorithms for Resource Allocation in 5G Network Slicing \\
+Supervisor: \href{https://scholar.google.com/citations?user=33d716cAAAAJ&hl=en}{Dr. M. H. Manshaei}
+\begin{itemize}
+    \item Developed and evaluated reinforcement learning models, including DQN and Dueling DQN, using TensorFlow to optimize dynamic resource allocation in 5G network slicing. \href{https://github.com/aliahan/network-slicing-with-RL}{(GitHub)} 
+    \item Designed and implemented a custom Gymnasium (OpenAI Gym) simulation environment to evaluate model robustness under varying 5G network load and slicing conditions.
+
+\end{itemize}
+
+\vspace{-3mm}
+
+\section{Publications}
+
+\textbf{CN2F: A Cloud-Native Cellular Network Framework} \\
+Sepehr Ganji, Shirin Behnaminia, \textbf{Ali Ahangarpour}, et al. Cluster Computing, 2025. \href{https://link.springer.com/article/10.1007/s10586-025-05155-w}{(Available Online)}
+
+\vspace{2mm}
+
+\textbf{Measuring the OneWeb Satellite Network} \\
+Jinwei Zhao, Owen Perrin, \textbf{Ali Ahangarpour}, Jianping Pan. 9th Network Traffic Measurement and Analysis Conference (TMA), 2025. \href{https://ieeexplore.ieee.org/document/11096999}{(Available Online)} \href{https://github.com/clarkzjw/tma25-oneweb}{(GitHub)}
+
+\vspace{2mm}
+
+\textbf{Trajectory-based Serving Satellite Identification with User Terminal's Field-of-View} \\
+\textbf{Ali Ahangarpour}, Jinwei Zhao, Jianping Pan. ACM Workshop on LEO Networking and Communication (LEONET), Co-located with ACM MobiCom, 2024. \href{https://onlineacademiccommunity.uvic.ca/starlink/wp-content/uploads/sites/8876/2024/09/leonet24-ali.pdf}{(Available Online)} \href{https://github.com/aliahan/SatInView}{(GitHub)}
+
+\vspace{-2mm}
+
+% \section{Notable Projects}
+
+% \textbf{NASA Turbofan Jet Engine Remaining Useful Life Prediction} \href{https://github.com/aliahan/NASA-TurboFanEngine-RUL-Prediction}{(GitHub)} \hfill \textit{Spring 2024}
+% \vspace{1mm}
+% \begin{itemize}
+%     \item Built data preparation and machine learning workflows in Python for predictive maintenance using multivariate time-series sensor data.
+%     \item Performed data cleaning, feature engineering, normalization, and modeling to improve predictive performance.
+%     \item Implemented and compared multiple machine learning approaches, including Logistic Regression, Random Forest, and Support Vector Machines.
+%     \item Analyzed and visualized model results to support interpretation and data-driven maintenance decisions.
+% \end{itemize}
+
+% \vspace{3mm}
+
+% \textbf{RL Algorithms for Resource Allocation in 5G Network Slicing} \href{https://github.com/aliahan/network-slicing-with-RL}{(GitHub)} \hfill \textit{Spring -- Summer 2023}
+% \vspace{1mm}
+% \begin{itemize}
+%     \item Developed and evaluated reinforcement learning models, including DQN and Dueling DQN, using TensorFlow for dynamic resource allocation.
+%     \item Designed and implemented a custom simulation environment to test model behavior under varying network conditions.
+%     \item Produced technical reports and documentation outlining implementation details and performance findings.
+% \end{itemize}
+
+% \vspace{-2mm}
+
+\section{Academic Work Experience}
+
+\textbf{Teaching Assistant and Lab Instructor, University of Victoria} \hfill \textit{Jan 2024 -- Dec 2025} 
+%Courses: Data Mining, Numerical Analysis, Algorithm Design II
+\begin{itemize}
+    \item Delivered lab instruction and academic support for Data Mining, Numerical Analysis, and Algorithm Design II, mentoring undergraduate and graduate students through complex technical concepts and programming assignments.
+\end{itemize}
+
+\vspace{2mm}
+
+\textbf{Tutor, University of Victoria - CAL Learning Assistance Program (LAP)} \hfill \textit{Sept 2023 -- Dec 2025} 
+\begin{itemize}
+    \item Provided one-on-one and group tutoring in Databases, Fundamentals of Programming, and Algorithm Design, helping students build foundational technical skills and improve academic performance.
+\end{itemize}
+
+
+\section{Coursework \& Certifications}
+
+\textbf{Deep Learning and Neural Networks with Keras} \href{https://www.coursera.org/account/accomplishments/verify/KA0CZWKXQ3YT}{(Credential)} \hfill \textit{Oct 2024} \\
+\textbf{Machine Learning with Python} \href{https://coursera.org/share/451ab48c23437c49056addb7f58a8cad}{(Credential)} \hfill \textit{Aug 2024} \\
+\textbf{AWS Cloud Practitioner Essentials} \href{https://coursera.org/share/839d22ad26b92b634962e34dc1700abf}{(Credential)} \hfill \textit{Feb 2024} \\
+\textbf{Unsupervised Learning, Recommenders, Reinforcement Learning} \href{https://coursera.org/share/c0f42282b3cfa94a02a0fdf903bd1739}{(Credential)} \hfill \textit{Sept 2023}
+
+\vspace{1mm}
+\textbf{Courses:} Data Mining, Artificial Intelligence, Advanced Programming, Data Analysis, Databases
+
+\section{Awards}
+
+\textbf{University of Victoria Fellowship Award, University of Victoria} \hfill \textit{Jul 2025} \\
+\textbf{Graduate Entrance Award, University of Victoria} \hfill \textit{Aug 2024} \\
+\textbf{University of Victoria Graduate Award, University of Victoria} \hfill \textit{May 2024}
+
+\clearpage
+
+
+\end{document}
